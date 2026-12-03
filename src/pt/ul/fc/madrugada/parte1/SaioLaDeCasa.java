@@ -42,7 +42,7 @@ public class SaioLaDeCasa {
         EntaoSeNaoPercebes.queAcabeiDeViver();
         JuntoAsMinhasCartas.juntoAsMinhasCartas();
         // esta espera só foi posta para testes. Tem de ficar a 0 antes de publicar!
-        JuntoAsMinhasCartas.pensandoBemNasAspas(5_000);
+        JuntoAsMinhasCartas.pensandoBemNasAspas(0);
     }
 
     public static void aEsperaTantoTempo() {

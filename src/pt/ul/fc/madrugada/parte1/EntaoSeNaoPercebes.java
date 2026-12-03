@@ -39,7 +39,7 @@ public class EntaoSeNaoPercebes {
     public static void queAcabeiDeViver() {
         // Por omissão usa-se o modo lento, que é apenas para testes. Quem chama deve
         // usar modoRapido = true.
-        queAcabeiDeViver(false);
+        queAcabeiDeViver(true);
     }
 
     public static void queAcabeiDeViver(boolean modoRapido) {
